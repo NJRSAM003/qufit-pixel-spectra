@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.pybdsf.log
+qufit_input/
+*.fits
+.DS_Store
